@@ -60,7 +60,7 @@ public class BioskopWithScanner01 {
                     System.out.print("Input penonton lainnya? (y/n): ");
                     pilihan = sc.nextLine();
 
-                    if (pilihan.equalsIgnoreCase("n")) {
+                    if (!pilihan.equalsIgnoreCase("y")) {
                         break;
                     }
                 }
